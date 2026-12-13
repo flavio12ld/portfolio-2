@@ -318,6 +318,20 @@ body.is-home .bg-veil {
     .spotlight-body { padding: 26px; }
 }
 
+.mission-head .badge { margin-top: 8px; }
+.mission-list { margin-top: 4px; }
+.mission-list li { position: relative; margin: 6px 0; padding-left: 18px; color: var(--muted); }
+.mission-list li::before { content: "›"; position: absolute; left: 0; color: var(--green); }
+.mission-tags { margin-top: 16px; }
+.mission-tech .more {
+    display: inline-flex;
+    margin-top: auto;
+    padding-top: 18px;
+    color: var(--green);
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+}
+
 /* Bandeau d'appel à l'action */
 .cta-band {
     position: relative; overflow: hidden; padding: 48px; border: 1px solid var(--line-strong); border-radius: 24px;
@@ -494,6 +508,349 @@ body.is-home .bg-veil {
 @media (max-width: 640px) { .docs { grid-template-columns: 1fr; } }
 .next-step { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
 .next-step h3 { font-size: 1.4rem; margin-top: 8px; }
+
+/* ==================================================
+   SAE 501 - PRESENTATION DETAILLEE
+================================================== */
+
+.sae501-section {
+    overflow: hidden;
+}
+
+.sae501-intro {
+    padding: 32px;
+    margin-bottom: 65px;
+    background: rgba(5, 25, 19, .85);
+    border: 1px solid rgba(0, 255, 157, .2);
+}
+
+.sae501-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.sae501-header > div {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.sae501-intro h3 {
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+}
+
+.sae501-intro p,
+.sae501-zone p,
+.sae501-detail p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.sae501-block {
+    margin-top: 75px;
+}
+
+.sae501-block-title {
+    margin-bottom: 25px;
+}
+
+.sae501-block-title h3 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin: 10px 0;
+}
+
+.sae501-block-title p {
+    color: var(--muted);
+    max-width: 750px;
+    line-height: 1.7;
+}
+
+/* SCHEMA */
+
+.sae501-diagram {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 12px;
+    background: rgba(5, 20, 15, .9);
+    border: 1px solid rgba(0, 255, 157, .2);
+    border-radius: 12px;
+}
+
+.sae501-diagram a {
+    display: block;
+    cursor: zoom-in;
+}
+
+
+.sae501-diagram img {
+    display: block;
+    width: 100%;
+    max-height: 700px;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 8px;
+    transition: transform .3s ease;
+}
+
+.sae501-diagram a:hover img {
+    transform: scale(1.005);
+}
+
+.sae501-diagram-caption {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 5px 3px;
+    color: var(--muted);
+    font-size: .8rem;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .sae501-diagram {
+        max-width: 100%;
+    }
+
+    .sae501-diagram img {
+        max-height: 500px;
+    }
+}
+
+/* ENVIRONNEMENTS */
+
+.sae501-zone {
+    padding: 26px;
+    height: 100%;
+    background: rgba(6, 25, 19, .82);
+    border: 1px solid rgba(0, 255, 157, .15);
+    transition: border-color .25s, transform .25s;
+}
+
+.sae501-zone:hover {
+    border-color: rgba(0, 255, 157, .5);
+    transform: translateY(-3px);
+}
+
+.sae501-zone h3 {
+    font-size: 1.2rem;
+    margin: 15px 0;
+}
+
+.sae501-zone-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 255, 157, .3);
+    color: var(--green);
+    font-family: monospace;
+    font-weight: 700;
+}
+
+.sae501-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.sae501-list li {
+    position: relative;
+    padding: 8px 0 8px 19px;
+    color: var(--muted);
+    line-height: 1.65;
+    font-size: .91rem;
+}
+
+.sae501-list li::before {
+    content: ">";
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-family: monospace;
+    font-weight: bold;
+}
+
+.sae501-list strong {
+    color: var(--text);
+}
+
+/* DETAILS */
+
+.sae501-detail {
+    padding: 30px;
+    background: rgba(5, 22, 17, .85);
+    border: 1px solid rgba(0, 255, 157, .16);
+}
+
+.sae501-detail h3 {
+    margin: 25px 0 15px;
+}
+
+.sae501-detail h3:first-child {
+    margin-top: 0;
+}
+
+.sae501-detail h4 {
+    margin: 22px 0 10px;
+    color: var(--green);
+}
+
+.sae501-detail .grid {
+    margin-top: 20px;
+}
+
+/* TABLE */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px 0;
+}
+
+.sae501-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 420px;
+}
+
+.sae501-table th,
+.sae501-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid rgba(0, 255, 157, .13);
+    color: var(--muted);
+}
+
+.sae501-table th {
+    color: var(--green);
+    font-family: monospace;
+    font-size: .8rem;
+    text-transform: uppercase;
+}
+
+.sae501-table td:first-child {
+    color: var(--cyan);
+    font-family: monospace;
+    font-weight: 700;
+}
+
+.sae501-note {
+    padding: 14px 18px;
+    border-left: 3px solid var(--cyan);
+    background: rgba(0, 220, 220, .04);
+    font-size: .88rem;
+}
+
+/* RESPONSABILITES */
+
+.sae501-personal {
+    border-color: rgba(0, 255, 157, .3);
+}
+
+.sae501-personal .badge {
+    margin-bottom: 8px;
+}
+
+/* AVANCEMENT */
+
+.sae501-status {
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    background: rgba(0, 255, 157, .04);
+    border: 1px solid rgba(0, 255, 157, .16);
+}
+
+.sae501-status p {
+    margin: 12px 0 0;
+}
+
+/* COMPETENCES */
+
+.sae501-skill {
+    padding: 22px;
+    height: 100%;
+    background: rgba(5, 25, 19, .8);
+    border: 1px solid rgba(0, 255, 157, .15);
+}
+
+.sae501-skill h4 {
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.sae501-skill p {
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: .9rem;
+}
+
+/* CONCLUSION */
+
+.sae501-conclusion {
+    margin-top: 75px;
+    padding: 35px;
+    border: 1px solid rgba(0, 255, 157, .3);
+    background: linear-gradient(
+        135deg,
+        rgba(0, 255, 157, .07),
+        rgba(0, 20, 15, .9)
+    );
+}
+
+.sae501-conclusion h3 {
+    font-size: 1.6rem;
+    margin: 15px 0;
+}
+
+.sae501-conclusion p {
+    color: var(--muted);
+    line-height: 1.8;
+    max-width: 850px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .sae501-intro,
+    .sae501-detail,
+    .sae501-conclusion {
+        padding: 20px;
+    }
+
+    .sae501-header {
+        align-items: flex-start;
+    }
+
+    .sae501-header .index-num {
+        display: none;
+    }
+
+    .sae501-block {
+        margin-top: 50px;
+    }
+
+    .sae501-diagram {
+        padding: 8px;
+    }
+
+    .sae501-diagram-caption {
+        flex-direction: column;
+    }
+
+    .sae501-zone {
+        padding: 20px;
+    }
+
+}
 
 /* ---------- Veille ---------- */
 .watch { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 52px; align-items: center; padding: 46px 0; }
