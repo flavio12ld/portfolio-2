@@ -510,6 +510,49 @@ body.is-home .bg-veil {
 .next-step h3 { font-size: 1.4rem; margin-top: 8px; }
 
 /* ==================================================
+   SAE 502 
+================================================== */
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0;
+}
+
+.project-tags span {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border: 1px solid #008f5a;
+    border-radius: 20px;
+    color: #00e6a0;
+    background: rgba(0, 143, 90, 0.08);
+    font-size: 12px;
+    font-weight: 600;
+    font-family: monospace;
+}
+.project-deliverables {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px dashed rgba(0, 143, 90, 0.3);
+}
+
+.project-deliverables strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #00e5e5;
+    font-size: 11px;
+    font-family: monospace;
+    letter-spacing: 1px;
+}
+
+.project-deliverables p {
+    margin: 0;
+    color: #00e5e5;
+    font-size: 14px;
+    line-height: 1.6;
+}
+/* ==================================================
    SAE 501 - PRESENTATION DETAILLEE
 ================================================== */
 
@@ -850,6 +893,190 @@ body.is-home .bg-veil {
         padding: 20px;
     }
 
+}
+
+/* ==================================================
+  Projet Carnibal 
+================================================== */
+/* CARTE PROJET CARNIBAL */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    padding: 26px;
+    background: linear-gradient(
+        145deg,
+        rgba(10, 28, 21, 0.96),
+        rgba(3, 14, 11, 0.98)
+    );
+    border: 1px solid rgba(0, 180, 110, 0.25);
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: #00b875;
+    box-shadow: 0 10px 30px rgba(0, 180, 110, 0.10);
+}
+
+/* EN-TÊTE */
+
+.project-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.project-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #008f5a;
+    border-radius: 11px;
+    color: #00e6a0;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+.project-status {
+    padding: 6px 12px;
+    border: 1px solid #008f80;
+    border-radius: 20px;
+    color: #00e5e5;
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* TITRE ET DESCRIPTION */
+
+.project-card h3 {
+    margin: 0 0 10px;
+    color: #e2eee9;
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+.project-card > p {
+    margin: 0 0 16px;
+    color: #9eb5aa;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+/* BADGES TECHNOLOGIES */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 4px 0 16px;
+}
+
+.project-tags span {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border: 1px solid #008f5a;
+    border-radius: 20px;
+    color: #00e6a0;
+    background: rgba(0, 143, 90, 0.08);
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* LIVRABLES ET INTERVENTIONS */
+
+.project-deliverables,
+.project-scope {
+    margin-top: 12px;
+    padding-top: 14px;
+    border-top: 1px dashed rgba(0, 143, 90, 0.3);
+}
+
+.project-deliverables strong,
+.project-scope strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #00e5e5;
+    font-family: monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.project-deliverables p,
+.project-scope p {
+    margin: 0;
+    color: #00dede;
+    font-size: 13px;
+    line-height: 1.6;
+}
+/* ==================================================
+  Projet CTF
+================================================== */
+/* CARTE PROJET CHIMERE */
+
+.project-card--chimere {
+    display: flex;
+    flex-direction: column;
+    padding: 26px;
+    background: linear-gradient(
+        145deg,
+        rgba(10, 28, 21, 0.96),
+        rgba(3, 14, 11, 0.98)
+    );
+    border: 1px solid rgba(0, 180, 110, 0.25);
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.project-card--chimere:hover {
+    transform: translateY(-4px);
+    border-color: #00b875;
+    box-shadow: 0 10px 30px rgba(0, 180, 110, 0.10);
+}
+/* Réduire la taille des cartes */
+.project-card {
+    padding: 18px;
+    min-height: auto;
+    height: auto;
+}
+
+/* Éviter que les cartes s'étirent sur toute la hauteur */
+.projects-grid {
+    align-items: start;
+}
+
+/* Réduire les espacements intérieurs */
+.project-card h3 {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.project-card > p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.project-tags {
+    gap: 6px;
+    margin: 10px 0;
+}
+
+.project-tags span {
+    padding: 5px 9px;
+    font-size: 10px;
+}
+
+.project-deliverables,
+.project-scope {
+    margin-top: 8px;
+    padding-top: 10px;
 }
 
 /* ---------- Veille ---------- */
